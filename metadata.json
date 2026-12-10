@@ -1,0 +1,8 @@
+{
+  "name": "Jejak Bersih: Aksi Pilah & PHBS",
+  "description": "Game web edukasi 2D pixel-art side-scrolling bergaya HD-2D tentang pilah sampah organik-anorganik dan perilaku hidup bersih sehat (PHBS) untuk anak sekolah dan sosialisasi desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
